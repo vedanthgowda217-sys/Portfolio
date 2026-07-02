@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Primary SEO -->
+  <title>Vedanth R | Computer Science Student & Aspiring Software Engineer</title>
+  <meta name="description" content="Portfolio of Vedanth R — Computer Science student passionate about Python, web development, and building real-world software solutions. Based in Bengaluru, India.">
+  <meta name="keywords" content="Vedanth R, Software Engineer, Python Developer, Web Developer, Computer Science, Portfolio, Bengaluru">
+  <meta name="author" content="Vedanth R">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vedanthr.dev/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vedanth R | Aspiring Software Engineer">
+  <meta property="og:description" content="Computer Science student passionate about Python, web technologies, and innovative software solutions.">
+  <meta property="og:url" content="https://vedanthr.dev/">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vedanth R | Aspiring Software Engineer">
+  <meta name="twitter:description" content="Computer Science student passionate about Python, web technologies, and innovative software solutions.">
+  <meta name="twitter:image" content="assets/images/profile-placeholder.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vedanth R",
+    "jobTitle": "Computer Science Student",
+    "description": "Aspiring Software Engineer passionate about Python and Web Technologies",
+    "email": "vedanthgowda02@gmail.com",
+    "telephone": "+918310167079",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "url": "https://vedanthr.dev/",
+    "sameAs": [
+      "https://www.linkedin.com/in/vedanth-r-878789375",
+      "https://github.com/vedanthgowda217-sys"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Jain University"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-screen" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-logo">VR</div>
+      <div class="loader-bar"><span></span></div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-accent">V</span>edanth<span class="brand-dot">.</span>
+      </a>
+
+      <div class="nav-actions d-flex align-items-center gap-2 order-lg-last">
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+        </button>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-indicator" id="nav-indicator"></div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div id="particles-js" aria-hidden="true"></div>
+      <div class="hero-gradient"></div>
+      <div class="container hero-container">
+        <div class="row align-items-center min-vh-100 py-5">
+          <div class="col-lg-7 order-2 order-lg-1" data-aos="fade-right" data-aos-duration="800">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Vedanth R</h1>
+            <p class="hero-subtitle">Computer Science Student</p>
+            <p class="hero-role">
+              Aspiring <span id="typing-text" class="typing-text"></span><span class="typing-cursor">|</span>
+            </p>
+            <div class="hero-buttons d-flex flex-wrap gap-3 mt-4">
+              <a href="assets/resume/Vedanth_R_Resume.pdf" class="btn btn-primary-custom" download>
+                <i class="bi bi-download me-2"></i>Download Resume
+              </a>
+              <a href="#projects" class="btn btn-outline-custom">
+                <i class="bi bi-folder2-open me-2"></i>View Projects
+              </a>
+              <a href="#contact" class="btn btn-secondary-custom">
+                <i class="bi bi-envelope me-2"></i>Contact Me
+              </a>
+            </div>
+            <div class="hero-social d-flex gap-3 mt-4">
+              <a href="https://www.linkedin.com/in/vedanth-r-878789375?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/vedanthgowda217-sys" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="mailto:vedanthgowda02@gmail.com" aria-label="Email">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center mb-5 mb-lg-0" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+            <div class="profile-wrapper">
+              <div class="profile-ring ring-1"></div>
+              <div class="profile-ring ring-2"></div>
+              <div class="profile-ring ring-3"></div>
+              <div class="profile-image-container glass-card">
+                <img src="assets/images/profile-placeholder.svg" alt="Vedanth R - Profile Photo" class="profile-image" loading="lazy" width="320" height="320">
+              </div>
+              <div class="profile-badge glass-card">
+                <i class="bi bi-code-slash"></i>
+                <span>Open to Opportunities</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Who I Am</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="row align-items-center mt-5 g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="about-content glass-card p-4 p-lg-5">
+              <p class="about-text">
+                I am a BSC student with a strong passion for <strong>Software Development</strong>, <strong>Python Programming</strong>, and <strong>Web Technologies</strong>. I enjoy building real-world applications, solving problems, and continuously learning new technologies. My goal is to contribute to innovative software solutions while growing as a professional software engineer.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="row g-4">
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-folder-check"></i></div>
+                  <h3 class="stat-number" data-count="5">0</h3>
+                  <p class="stat-label">Projects Completed</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-briefcase"></i></div>
+                  <h3 class="stat-number" data-count="1">0</h3>
+                  <p class="stat-label">Internships</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-award"></i></div>
+                  <h3 class="stat-number" data-count="2">0</h3>
+                  <p class="stat-label">Certifications</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center">
+                  <div class="stat-icon"><i class="bi bi-mortarboard"></i></div>
+                  <h3 class="stat-number" data-count="7.8" data-decimal="true">0</h3>
+                  <p class="stat-label">CGPA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technical Expertise</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-category glass-card h-100">
+              <div class="skill-category-header">
+                <i class="bi bi-code-square"></i>
+                <h3>Programming</h3>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Python</span><span>90%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>C++</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-category glass-card h-100">
+              <div class="skill-category-header">
+                <i class="bi bi-globe2"></i>
+                <h3>Web</h3>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>HTML</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-category glass-card h-100">
+              <div class="skill-category-header">
+                <i class="bi bi-server"></i>
+                <h3>Backend</h3>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Flask</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-category glass-card h-100">
+              <div class="skill-category-header">
+                <i class="bi bi-database"></i>
+                <h3>Database</h3>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>MySQL</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-category glass-card h-100">
+              <div class="skill-category-header">
+                <i class="bi bi-bar-chart-line"></i>
+                <h3>Data Analytics</h3>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Excel</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Pandas</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>NumPy</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-category glass-card h-100">
+              <div class="skill-category-header">
+                <i class="bi bi-people"></i>
+                <h3>Soft Skills</h3>
+              </div>
+              <div class="soft-skills">
+                <span class="skill-tag">Public Speaking</span>
+                <span class="skill-tag">Communication</span>
+                <span class="skill-tag">Teamwork</span>
+                <span class="skill-tag">Problem Solving</span>
+                <span class="skill-tag">Leadership</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">Experience</span>
+          <h2 class="section-title">Work Journey</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="timeline mt-5">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">College Internship</span>
+              <h3 class="timeline-title">CS Internship</h3>
+              <p class="timeline-org">College Program</p>
+              <p class="timeline-desc">Completed a Computer Science internship focused on practical software development, problem-solving, and collaborative project work within a college environment.</p>
+              <div class="timeline-tags">
+                <span>Software Development</span>
+                <span>Team Collaboration</span>
+                <span>Problem Solving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="row g-4 mt-4 justify-content-center">
+          <div class="col-lg-6" data-aos="fade-up">
+            <article class="project-card glass-card h-100">
+              <div class="project-image-wrapper">
+                <div class="project-image-placeholder">
+                  <i class="bi bi-calculator"></i>
+                </div>
+                <div class="project-overlay">
+                  <a href="https://github.com/vedanthgowda217-sys/BMI-Calculator" target="_blank" rel="noopener noreferrer" class="project-overlay-link" aria-label="View on GitHub">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body p-4">
+                <h3 class="project-title">BMI Calculator</h3>
+                <p class="project-desc">Developed a BMI Calculator website that helps users calculate their Body Mass Index with an intuitive interface and location integration.</p>
+                <div class="project-meta">
+                  <p><strong>Role:</strong> Frontend Designer, Tester</p>
+                </div>
+                <div class="project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>Python</span>
+                  <span>Google Maps API</span>
+                </div>
+                <div class="project-actions d-flex gap-2 mt-3">
+                  <button class="btn btn-sm btn-outline-custom" disabled title="Live demo coming soon">
+                    <i class="bi bi-box-arrow-up-right me-1"></i>Live Demo
+                  </button>
+                  <a href="https://github.com/vedanthgowda217-sys/BMI-Calculator" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary-custom">
+                    <i class="bi bi-github me-1"></i>GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="timeline mt-5">
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot active"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Currently Pursuing</span>
+              <h3 class="timeline-title">Bachelor of Computer Science</h3>
+              <p class="timeline-org">Jain University</p>
+              <p class="timeline-desc">CGPA: <strong>7.8</strong></p>
+              <span class="status-badge">In Progress</span>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Higher Secondary</span>
+              <h3 class="timeline-title">Pre-University</h3>
+              <p class="timeline-org">Deeksha PU College</p>
+              <p class="timeline-desc">Score: <strong>65%</strong></p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Secondary</span>
+              <h3 class="timeline-title">SSLC</h3>
+              <p class="timeline-org">VET School</p>
+              <p class="timeline-desc">Score: <strong>75%</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="row g-4 mt-4 justify-content-center">
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="cert-card glass-card h-100">
+              <div class="cert-icon"><i class="bi bi-patch-check-fill"></i></div>
+              <h3>Introduction to Python</h3>
+              <p class="cert-issuer">IBM</p>
+              <p class="cert-desc">Foundational Python programming concepts and best practices.</p>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="cert-card glass-card h-100">
+              <div class="cert-icon linkedin"><i class="bi bi-linkedin"></i></div>
+              <h3>Discover the Possibilities of Generative AI</h3>
+              <p class="cert-issuer">LinkedIn Learning</p>
+              <p class="cert-desc">Exploring generative AI applications and their impact on modern technology.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="row g-5 mt-4">
+          <div class="col-lg-5" data-aos="fade-right">
+            <div class="contact-info glass-card p-4 p-lg-5 h-100">
+              <h3>Let's Connect</h3>
+              <p class="contact-intro">I'm open to internships, collaborations, and new opportunities. Feel free to reach out!</p>
+              <ul class="contact-list">
+                <li>
+                  <i class="bi bi-person"></i>
+                  <div><span>Name</span><strong>Vedanth R</strong></div>
+                </li>
+                <li>
+                  <i class="bi bi-geo-alt"></i>
+                  <div><span>Location</span><strong>Bengaluru, Karnataka, India</strong></div>
+                </li>
+                <li>
+                  <i class="bi bi-envelope"></i>
+                  <div><span>Email</span><a href="mailto:vedanthgowda02@gmail.com">vedanthgowda02@gmail.com</a></div>
+                </li>
+                <li>
+                  <i class="bi bi-telephone"></i>
+                  <div><span>Phone</span><a href="tel:+918310167079">+91 8310167079</a></div>
+                </li>
+                <li>
+                  <i class="bi bi-linkedin"></i>
+                  <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/vedanth-r-878789375?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">vedanth-r</a></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <form id="contact-form" class="contact-form glass-card p-4 p-lg-5">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control custom-input" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control custom-input" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" class="form-control custom-input" id="subject" name="subject" placeholder="Subject" required>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control custom-input" id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary-custom w-100" id="submit-btn">
+                    <span class="btn-text"><i class="bi bi-send me-2"></i>Send Message</span>
+                    <span class="btn-loading d-none"><span class="spinner-border spinner-border-sm me-2"></span>Sending...</span>
+                  </button>
+                  <div id="form-status" class="form-status mt-3" role="alert"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content text-center">
+        <div class="footer-social d-flex justify-content-center gap-3 mb-3">
+          <a href="https://www.linkedin.com/in/vedanth-r-878789375?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com/vedanthgowda217-sys" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="bi bi-github"></i>
+          </a>
+          <a href="mailto:vedanthgowda02@gmail.com" aria-label="Email">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Vedanth R. All rights reserved.</p>
+        <p class="footer-made">Made with <i class="bi bi-heart-fill"></i> using HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
